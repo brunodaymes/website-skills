@@ -53,3 +53,5 @@ Each skill ships the same three small scripts (Node 18+, Playwright: `npm i -D p
 ## License
 
 MIT. Made by [Bruno Daymes](https://brunodaymes.com), who redesigns websites for small businesses.
+
+**Rather have it done for you?** Send your website at [studio.brunodaymes.com](https://studio.brunodaymes.com/?ref=website-skills) and get a concept of your new homepage, free.
