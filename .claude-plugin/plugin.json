@@ -1,0 +1,10 @@
+{
+  "name": "website-skills",
+  "version": "1.0.0",
+  "description": "Redesign, migrate and show websites that already exist: capture the current site, rebuild it with the client's real text and links, check every scroll position on desktop and phone, and build a before/after page for the client.",
+  "author": { "name": "Bruno Daymes", "url": "https://brunodaymes.com" },
+  "homepage": "https://github.com/brunodaymes/website-skills",
+  "repository": "https://github.com/brunodaymes/website-skills",
+  "license": "MIT",
+  "keywords": ["website redesign", "redesign existing website", "website migration", "before and after", "website proposal", "rocket.new", "anything app builder", "restaurant website", "redesenhar site"]
+}

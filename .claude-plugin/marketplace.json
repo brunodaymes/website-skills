@@ -1,0 +1,16 @@
+{
+  "name": "website-skills",
+  "owner": { "name": "Bruno Daymes", "url": "https://brunodaymes.com" },
+  "metadata": { "description": "Skills for redesigning, migrating and presenting websites that already exist." },
+  "plugins": [
+    {
+      "name": "website-skills",
+      "source": "./",
+      "description": "Redesign, migrate and show websites that already exist, with the client's real text and links, checked at every scroll position on desktop and phone.",
+      "author": { "name": "Bruno Daymes", "url": "https://brunodaymes.com" },
+      "homepage": "https://github.com/brunodaymes/website-skills",
+      "category": "design",
+      "keywords": ["website redesign", "website migration", "before and after", "website proposal", "restaurant website"]
+    }
+  ]
+}

@@ -1,0 +1,5 @@
+node_modules/
+site-capture/
+check/
+before-after/
+.DS_Store
